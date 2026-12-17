@@ -1,3 +1,5 @@
+> **Credit:** This is a copy of the [davidecelentano](https://github.com/davidecelentano) project's [iosctlsh](https://github.com/davidecelentano/iosctlsh). All credit goes to the original authors. This copy is being developed further by Hamedo Dev (حميدو ديف). The original GPL-3.0 license is kept unchanged.
+
 # `iOS Control` - Manage iOS devices on Linux via USB
 
 *A Linux-based command-line utility for managing iOS devices, including backups, restores, updates, and more.*
